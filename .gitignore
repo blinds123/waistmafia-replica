@@ -1,0 +1,8 @@
+.DS_Store
+server.log
+server.pid
+body-start.html
+waistmafia-source.html
+process-html.sh
+fix-json-images.sh
+.claude/
